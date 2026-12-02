@@ -18,7 +18,7 @@ groups:
         image: assets/img/repos/nv_centers_code.png
         description: A 7-level Lindblad model of the NV center (CW-ODMR, Ramsey, GSLAC/ESLAC under electric fields) and DFT calculations of the zero-field splitting and its Stark shift.
         tags: [QuTiP, PySCF]
-        project: /projects/2_fiber_magnetometer/
+        project: /projects/qubiz_nv_simulations/
 
   - title: Nanographenes
     blurb: Numerics from my internship at CIC nanoGUNE.

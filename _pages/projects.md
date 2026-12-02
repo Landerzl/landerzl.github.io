@@ -5,7 +5,7 @@ permalink: /projects/
 description: Research, lab work, and things I build.
 nav: true
 nav_order: 3
-display_categories: [research, non-scientific]
+display_categories: [research, qubiz.team, non-scientific]
 horizontal: false
 ---
 

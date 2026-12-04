@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Superconducting resonator for STM
-description: Designing a superconducting λ/4 microwave resonator that is itself the sample of an ESR-STM, with Prof. Nacho Pascual's group. Work in progress.
+description: Design of a superconducting λ/4 microwave resonator that is itself the sample of an ESR-STM, with Prof. Nacho Pascual's group (Oct.–Nov. 2026).
 img: assets/img/cards/resonator.png
 importance: 6
 category: research
@@ -16,7 +16,7 @@ category: research
   }
 </style>
 
-Starting in October 2026, I am designing and simulating a superconducting microwave resonator for a low-temperature STM, in collaboration with Prof. Nacho Pascual's Quantum Probe Microscopy Group at [CIC nanoGUNE](https://www.nanogune.eu). It builds on the RF work from my [internship there](/projects/3_nanogune/).
+From October to November 2026 I designed and simulated a superconducting microwave resonator for a low-temperature STM, in collaboration with Prof. Nacho Pascual's Quantum Probe Microscopy Group at [CIC nanoGUNE](https://www.nanogune.eu). It builds on the RF work from my [internship there](/projects/3_nanogune/).
 
 ## Motivation
 
@@ -112,9 +112,6 @@ To make sure the right mode is the resonator, I looked at the field of each eige
 
 For my own chip this matters directly: the galvanic tap near the short is closer to the inductive case, where the 2D model underestimated the coupling.
 
-## Next steps
+## Where it stopped
 
-- **Simulate my chip.** Run the same eigenfrequency model on the Au/Nb layout to get $$f$$ and $$Q_c$$ of each tapped resonator, and electrostatic simulations of the pad and tip–pad capacitance, to replace the assumed values in the analytical model.
-- **Practical constraints.** Fix the substrate and the Au/Nb thicknesses with fabrication, check how many RF lines the sample holder allows, and settle the field orientation (in-plane is much safer for the superconductor).
-
-_To be continued._
+The project ended in November 2026. The open steps at that point were to run the same eigenfrequency model on my own Au/Nb layout, to compute the pad and tip–pad capacitances electrostatically, and to fix the substrate and film thicknesses with fabrication.
